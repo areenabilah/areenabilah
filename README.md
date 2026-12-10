@@ -1,4 +1,4 @@
-### Reen's Safe Space 🍓
+### reen's safe space 🍓
 
 <details>
   <summary><b>about her (●'◡'●)</b></summary><br>
