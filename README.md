@@ -1,7 +1,7 @@
 # Reen's Safe Space 🍓
 
 <details>
-  <summary><b>about her</b></summary><br>
+  <summary><b>about her (●'◡'●)</b></summary><br>
   
 *she/her*<br>
 *twice and tawog enthusiast*<br>
