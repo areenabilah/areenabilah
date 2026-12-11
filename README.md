@@ -1,7 +1,7 @@
-### reen's safe space 🍓<img width="32" src="cattogif1.gif"/>
+### reen's safe space 🍓<img width="32" src="gallery/cattogif1.gif"/>
 
 <div align="center">
-<img src="bannercatto.gif" width="400"/>
+<img src="gallery/bannercatto.gif" width="400"/>
 </div>
 
 <details>
