@@ -1,6 +1,4 @@
-### reen's safe space 🍓
-
-<img align="right" width="40" src="cattogif1.gif"/>
+### reen's safe space 🍓<img align="right" width="35" src="cattogif1.gif"/>
 
 <details>
   <summary><b>about her (●'◡'●)</b></summary><br>
